@@ -1,7 +1,7 @@
 {
   "version_code": 48,
   "version_name": "1.5.39",
-  "apk_url": "https://github.com/vdlaptrinh/esp_web_flasher/releases/download/v1.5.39/VDLapTrinh-R1-v1.5.39.apk",
+  "apk_url": "https://github.com/vdlaptrinh/esp_web_flasher/releases/latest/download/v1.5.39/VDLapTrinh-R1-v1.5.39.apk",
   "sha256": "71ec845291d86c848165944424d174393b467d2687f1ba0d2f2576926ace513a",
   "size": 16312447,
   "notes": "Phiên bản VDLapTrinh v1.5.39 - tích hợp tool Ngày này năm xưa."
