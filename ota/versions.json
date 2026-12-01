@@ -10,7 +10,7 @@
     "notes": "Ban khoi tao Web Control + OTA GitHub cho cua hang CH02"
   },
   "CH03": {
-    "version": "2.2.0",
+    "version": "2.2.1",
     "file": "CH03.bin",
     "notes": "CH03-ETH: Ethernet W5500 + WiFi du phong + Web UI + GitHub OTA"
   }
