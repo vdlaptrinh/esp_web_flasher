@@ -1,0 +1,17 @@
+{
+  "CH01": {
+    "version": "2.6.0",
+    "file": "CH01.bin",
+    "notes": "Ban khoi tao Web Control + OTA GitHub cho cua hang CH01"
+  },
+  "CH02": {
+    "version": "2.6.0",
+    "file": "CH02.bin",
+    "notes": "Ban khoi tao Web Control + OTA GitHub cho cua hang CH02"
+  },
+  "CH03": {
+    "version": "2.2.0",
+    "file": "CH03.bin",
+    "notes": "CH03-ETH: Ethernet W5500 + WiFi du phong + Web UI + GitHub OTA"
+  }
+}
