@@ -1,8 +1,8 @@
 {
-  "version_code": 48,
-  "version_name": "1.5.39",
-  "apk_url": "https://github.com/vdlaptrinh/esp_web_flasher/releases/latest/download/v1.5.39/VDLapTrinh-R1-v1.5.39.apk",
-  "sha256": "71ec845291d86c848165944424d174393b467d2687f1ba0d2f2576926ace513a",
-  "size": 16312447,
-  "notes": "Phiên bản VDLapTrinh v1.5.39 - tích hợp tool Ngày này năm xưa."
+  "version_code": 53,
+  "version_name": "1.5.44",
+  "apk_url": "https://github.com/vdlaptrinh/esp_web_flasher/releases/download/v1.5.44/VDLapTrinh-R1-v1.5.44.apk",
+  "sha256": "b21cc86cc95bc6c0151d12feb4aef8db9b0286425f3ea6f3bcd98bb75b96e776",
+  "size": 16323420,
+  "notes": "Phiên bản VDLapTrinh v1.5.44 - sửa lỗi TLS/SSL khi kết nối OTA & WebSocket qua Cloudflare trên Android 5.1."
 }
